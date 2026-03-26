@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NDEGWA ELECTRONICS | One Repair at a Time</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0b3c5d;
+            --gold: #f39c12;
+            --whatsapp: #25D366;
+            --light-bg: #f8f9fa;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; scroll-behavior: smooth; }
+
+        /* Navigation */
+        nav { background: var(--primary); padding: 15px; position: sticky; top: 0; z-index: 1000; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: 600; font-size: 0.9rem; }
+        nav a:hover { color: var(--gold); }
+
+        /* Hero */
+        header {
+            background: linear-gradient(rgba(11, 60, 93, 0.8), rgba(11, 60, 93, 0.8)),
+                        url('https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=2001');
+            background-size: cover; background-position: center;
+            color: white; padding: 100px 20px; text-align: center;
+        }
+        .motto { font-style: italic; color: var(--gold); font-size: 1.2rem; margin: 10px 0; }
+
+        /* Floating WhatsApp */
+        .whatsapp-btn {
+            position: fixed; bottom: 30px; right: 30px; background: var(--whatsapp);
+            color: white; width: 60px; height: 60px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 1001; text-decoration: none;
+            transition: 0.3s;
+        }
+        .whatsapp-btn:hover { transform: scale(1.1); }
+
+        /* Sections */
+        section { padding: 60px 20px; max-width: 1100px; margin: 0 auto; }
+        h2 { text-align: center; color: var(--primary); margin-bottom: 40px; }
+        h2::after { content: ''; display: block; width: 50px; height: 3px; background: var(--gold); margin: 10px auto; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: var(--light-bg); padding: 25px; border-radius: 10px; border-top: 4px solid var(--primary); }
+        .card h3 { color: var(--primary); margin-bottom: 10px; }
+
+        /* Tips Section */
+        .tips { background: var(--primary); color: white; padding: 40px; border-radius: 15px; }
+        .tips ul { list-style: none; padding-top: 20px; }
+        .tips li { margin-bottom: 15px; padding-left: 25px; position: relative; }
+        .tips li::before { content: '⚡'; position: absolute; left: 0; color: var(--gold); }
+
+        /* Contact Box */
+        .contact-box { background: #eee; padding: 40px; border-radius: 15px; text-align: center; }
+        .btn-maps { display: inline-block; margin-top: 15px; padding: 10px 20px; background: var(--primary); color: white; text-decoration: none; border-radius: 5px; }
+
+        footer { text-align: center; padding: 30px; background: #222; color: #888; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<a href="https://wa.me/254720969187?text=Hello%20Ndegwa%20Electronics,%20I%20need%20help%20with%20a%20repair." class="whatsapp-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="35" alt="WhatsApp">
+</a>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#repairs">Repairs</a>
+    <a href="#install">Installations</a>
+    <a href="#tips">Pro Tips</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+    <h1 style="font-size: 3rem;">NDEGWA ELECTRONICS</h1>
+    <p class="motto">"One Repair at a Time"</p>
+    <p>Providing Trusted Services in Nyeri Since 1999</p>
+    <p>just one call away. you are wellcome</p>
+</header>
+
+<section id="repairs">
+    <h2>Our Repair Expertise</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Living Room & Audio</h3>
+            <p>TVs, Radios, Music Systems, Home Theatres, DVD Players, and Subwoofers.</p>
+        </div>
+        <div class="card">
+            <h3>Kitchen & Appliances</h3>
+            <p>Washing Machines, Microwaves, Blenders, Ovens, c Cookers, and Kettles.</p>
+        </div>
+        <div class="card">
+            <h3>Personal & Comfort</h3>
+            <p>Iron Boxes, Heaters, Fans, AC Units, Hair Dryers, and Vacuum Cleaners.</p>
+        </div>
+        <div class="card">
+            <h3>Industrial</h3>
+            <p>Water Pumps and General Electronic Device Repair.</p>
+        </div>
+    </div>
+</section>
+
+<section id="install" style="background: #fdfdfd; max-width: 100%;">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 20px;">
+        <h2>Professional Installation</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Full House Wiring</h3>
+                <p>Complete electricity installation for new homes and offices.</p>
+            </div>
+            <div class="card">
+                <h3>Car & Bike Music</h3>
+                <p>Expert installation of sound systems for vehicles and motorcycles.</p>
+            </div>
+            <div class="card">
+                <h3>Appliances</h3>
+                <p>Professional setup of Washing Machines and AC Units.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tips">
+    <div class="tips">
+        <h1 style="color: white; text-align: left;">Pro Tips for Your Electronics</h1>
+        <ul>
+            <li><strong>Use Surge Protectors:</strong> Always use a guard for your Fridge and TV to avoid damage from Nyeri power surges.</li>
+            <li><strong>Keep it Clean:</strong> Dust is the enemy! Clean the back of your TV and Radio regularly to prevent overheating.</li>
+            <li><strong>Dry Hands:</strong> Never touch your iron box or hair dryer with wet hands to avoid electrical shock.</li>
+            <li><strong>Proper Unplugging:</strong> Always pull the plug, not the cable, to prevent internal wire breakage.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-box">
+        <h2>Customer Support</h2>
+        <p>Expert service you can count on. Open Mon-Sat.</p>
+        <div style="margin: 20px 0;">
+            <p>  Phone: <strong> 0720969187 </strong></p>
+            <p>  Email: <strong>wachiralawrence@gmail.com</strong></p>
+        </div>
+        <p> Location: Nyeri Town</p>
+        <a href="https://share.google/ko6BpqkVwfBq7bz44" class="btn-maps" target="_blank">View Google Maps Location</a>
+    </div>
+</section>Warranty: "We offer a 30-day warranty on all repairs."
+
+Uncollected Items: "Items not collected within 90 days will be sold to cover repair costs."
+
+Liability: "Ndegwa Electronics is not liable for data loss on smart devices or pre-existing board damage."
+
+<<footer>
+    <p>&copy; 1999 - 2026 NDEGWA ELECTRONICS. All Rights Reserved.</p>
+    <p style="font-size: 0.7rem; opacity: 0.6;">Unauthorized duplication of website content or design is prohibited.</p>
+</footer>
+all
+</body>
+</html>a
